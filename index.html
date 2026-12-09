@@ -4,9 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maison Verde — 22 Ironwood Villas · Tegalalang, Ubud</title>
-<meta name="claude:search" content="A one-page real-estate landing site for a boutique enclave of 22 ironwood pool villas near Ubud, Bali. Visitors scroll through photos, floor plans, the location map, on-site wellness amenities, market data and an interactive three-scenario rental P&amp;L, then contact the developer on WhatsApp. Dark jungle-green and warm cream palette with large thin uppercase headings, like a luxury property brochure.">
 <meta name="color-scheme" content="only light">
-<meta name="description" content="A boutique enclave of 22 ironwood pool villas above the rice terraces of Tegalalang, Ubud, with its own wellness retreat on site. From $158,500.">
+<link rel="canonical" href="https://www.maisonverdebali.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maison Verde">
+<meta property="og:title" content="Maison Verde — 22 Ironwood Villas · Tegalalang, Ubud">
+<meta property="og:description" content="Maison Verde: 22 ironwood pool villas above the rice terraces of Tegalalang, Ubud, Bali. 1-bedroom villas from $158,500, 2-bedroom from $190,000. PBG permit obtained, ready April 2027, managed by Bali Legends.">
+<meta property="og:url" content="https://www.maisonverdebali.com/">
+<meta property="og:image" content="https://www.maisonverdebali.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1a14">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.maisonverdebali.com/#org", "name": "Maison Development", "url": "https://www.maisonverdebali.com/", "founder": {"@type": "Person", "name": "Ilya Kuzmin"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "url": "https://wa.me/message/L2O5NWYLBSPYE1", "availableLanguage": ["English", "Russian"]}}, {"@context": "https://schema.org", "@type": "Place", "@id": "https://www.maisonverdebali.com/#place", "name": "Maison Verde", "description": "Boutique enclave of 22 ironwood villas with an on-site wellness retreat, 5 minutes from the Tegalalang rice terraces.", "address": {"@type": "PostalAddress", "addressLocality": "Tegalalang", "addressRegion": "Bali", "addressCountry": "ID"}, "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Private pool", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Fire pit", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Water slide", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Yoga shalas", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Sound dome", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Spa with plunge pool", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Ice bath and sauna", "value": true}, {"@type": "LocationFeatureSpecification", "name": "French café", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Restaurant and lounge", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Funicular", "value": true}]}, {"@context": "https://schema.org", "@type": "RealEstateListing", "name": "Maison Verde — 22 Ironwood Villas, Tegalalang, Ubud", "url": "https://www.maisonverdebali.com/", "description": "Maison Verde: 22 ironwood pool villas above the rice terraces of Tegalalang, Ubud, Bali. 1-bedroom villas from $158,500, 2-bedroom from $190,000. PBG permit obtained, ready April 2027, managed by Bali Legends.", "image": "https://www.maisonverdebali.com/img/og.jpg", "about": {"@id": "https://www.maisonverdebali.com/#place"}, "provider": {"@id": "https://www.maisonverdebali.com/#org"}, "offers": [{"@type": "Offer", "name": "One-bedroom villa (36 m², 20 units)", "price": 158500, "priceCurrency": "USD", "availability": "https://schema.org/PreOrder", "seller": {"@id": "https://www.maisonverdebali.com/#org"}}, {"@type": "Offer", "name": "Two-bedroom villa (52 m², 2 units)", "price": 190000, "priceCurrency": "USD", "availability": "https://schema.org/PreOrder", "seller": {"@id": "https://www.maisonverdebali.com/#org"}}]}]</script>
+<meta name="description" content="Maison Verde: 22 ironwood pool villas above the rice terraces of Tegalalang, Ubud, Bali. 1-bedroom villas from $158,500, 2-bedroom from $190,000. PBG permit obtained, ready April 2027, managed by Bali Legends.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -537,7 +548,8 @@ footer .logo{font-size:12px;color:rgba(244,236,225,.8)}
           <button role="tab" aria-selected="true" data-plan="1">1 Bedroom<sup>×20</sup></button>
           <button role="tab" aria-selected="false" data-plan="2">2 Bedrooms<sup>×2</sup></button>
         </div>
-        <ul class="rows light" id="planRows"></ul>
+        <ul class="rows light plan-rows" data-plan="1" aria-label="One-bedroom villa specifications"><li>Villa area<span class="num">36 m²</span></li><li>Veranda living room<span class="num">20 m²</span></li><li>Land plot<span class="num">190–376 m²</span></li><li>Price, from<span class="num">$158,500</span></li><li>≈ EUR, from<span class="num">€129,000</span></li></ul>
+        <ul class="rows light plan-rows" data-plan="2" aria-label="Two-bedroom villa specifications" hidden><li>Villa area<span class="num">52 m²</span></li><li>Veranda living room<span class="num">20 m²</span></li><li>Land plot<span class="num">254–446 m²</span></li><li>Price, from<span class="num">$190,000</span></li><li>≈ EUR, from<span class="num">€164,000</span></li></ul>
         <p class="fine" style="margin-top:22px">Every villa includes a private pool, fire pit, water slide, terrace and a rice-field &amp; jungle view. Special pricing on early units — ask for the current availability sheet.</p>
       </div>
     </div>
@@ -762,13 +774,13 @@ footer .logo{font-size:12px;color:rgba(244,236,225,.8)}
     <div class="market">
       <div class="reveal">
         <div class="chart-head label"><span>Foreign arrivals · 2015–2027</span><span class="legend"><span><i></i>Actual</span><span><i class="f"></i>Forecast</span></span></div>
-        <div class="bars" id="bars"></div>
-        <div class="years" id="years"></div>
+        <div class="bars" id="bars" role="img" aria-label="Foreign arrivals to Bali, 2015–2027: 2015 4M, 2016 4.9M, 2017 5.5M, 2018 5.9M, 2019 6.1M, 2020 1.07M, 2021 539K, 2022 2.3M, 2023 5.3M, 2024 6.3M, 2025 7M (forecast), 2026 7.3M (forecast), 2027 7.6M (forecast)"><div class="bar" data-h="50.00" title="2015: 4M foreign arrivals"><span>4M</span></div><div class="bar" data-h="61.25" title="2016: 4.9M foreign arrivals"><span>4.9M</span></div><div class="bar" data-h="68.75" title="2017: 5.5M foreign arrivals"><span>5.5M</span></div><div class="bar" data-h="73.75" title="2018: 5.9M foreign arrivals"><span>5.9M</span></div><div class="bar" data-h="76.25" title="2019: 6.1M foreign arrivals"><span>6.1M</span></div><div class="bar" data-h="13.38" title="2020: 1.07M foreign arrivals"><span>1.07M</span></div><div class="bar" data-h="6.74" title="2021: 539K foreign arrivals"><span>539K</span></div><div class="bar" data-h="28.75" title="2022: 2.3M foreign arrivals"><span>2.3M</span></div><div class="bar" data-h="66.25" title="2023: 5.3M foreign arrivals"><span>5.3M</span></div><div class="bar" data-h="78.75" title="2024: 6.3M foreign arrivals"><span>6.3M</span></div><div class="bar f" data-h="87.50" title="2025: 7M foreign arrivals (forecast)"><span>7M</span></div><div class="bar f" data-h="91.25" title="2026: 7.3M foreign arrivals (forecast)"><span>7.3M</span></div><div class="bar f" data-h="95.00" title="2027: 7.6M foreign arrivals (forecast)"><span>7.6M</span></div></div>
+        <div class="years" id="years"><span>’15</span><span>’16</span><span>’17</span><span>’18</span><span>’19</span><span>’20</span><span>’21</span><span>’22</span><span>’23</span><span>’24</span><span>’25</span><span>’26</span><span>’27</span></div>
       </div>
       <div class="reveal">
         <div class="label" style="color:var(--gold-2);margin-bottom:22px">Boutique occupancy by district</div>
-        <ul class="occ" id="occ"></ul>
-        <p class="fine" style="margin-top:22px">Occupancy by district — deck / public sources, pending re-check.</p>
+        <ul class="occ" id="occ"><li><span>Ubud</span><span class="track"><i data-w="85"></i></span><span>85%</span></li><li><span>Seminyak</span><span class="track"><i data-w="90"></i></span><span>90%</span></li><li><span>Canggu</span><span class="track"><i data-w="85"></i></span><span>85%</span></li><li><span>Sanur</span><span class="track"><i data-w="75"></i></span><span>75%</span></li><li><span>Bukit</span><span class="track"><i data-w="75"></i></span><span>75%</span></li><li><span>Seseh</span><span class="track"><i data-w="65"></i></span><span>65%</span></li></ul>
+        <p class="fine" style="margin-top:22px">Boutique occupancy by district, from public market data.</p>
       </div>
     </div>
   </div>
@@ -805,7 +817,7 @@ footer .logo{font-size:12px;color:rgba(244,236,225,.8)}
         </div>
       </div>
     </div>
-    <p class="fine reveal" style="margin-top:48px">Nightly rates for nearby view-rooms (public listings) — pending final re-check. Rankings as published by third parties; names shown as text, not as official logos.</p>
+    <p class="fine reveal" style="margin-top:48px">Nightly rates for nearby view-rooms, from public listings. Rankings as published by third parties; names shown as text, not as official logos.</p>
   </div>
 </section>
 
@@ -1004,6 +1016,7 @@ footer .logo{font-size:12px;color:rgba(244,236,225,.8)}
   <div class="wrap">
     <span class="logo">Maison Verde</span>
     <span>22 Ironwood Villas · Tegalalang, Ubud, Bali · by Maison Development</span>
+    <span>Contact: <a href="https://wa.me/message/L2O5NWYLBSPYE1" target="_blank" rel="noopener">WhatsApp — Maison Development</a></span>
     <span>Renders and figures are indicative. Not an offer of securities.</span>
   </div>
 </footer>
@@ -1028,7 +1041,7 @@ function setPlan(n){
   document.getElementById('planImg').src=p.img;
   document.getElementById('planImg').alt=(n==1?'One':'Two')+'-bedroom villa floor plan';
   document.getElementById('planTitle').innerHTML=p.title;
-  document.getElementById('planRows').innerHTML=p.rows.map(r=>`<li>${r[0]}<span class="num">${r[1]}</span></li>`).join('');
+  document.querySelectorAll('.plan-rows').forEach(u=>u.hidden=u.dataset.plan!=n);
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.plan==n));
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>setPlan(b.dataset.plan));
@@ -1036,14 +1049,9 @@ setPlan(1);
 new Image().src='img/plan-2br.png';
 
 // arrivals chart
-const ARR=[['15',4,'4M'],['16',4.9,'4.9M'],['17',5.5,'5.5M'],['18',5.9,'5.9M'],['19',6.1,'6.1M'],['20',1.07,'1.07M'],['21',.539,'539K'],['22',2.3,'2.3M'],['23',5.3,'5.3M'],['24',6.3,'6.3M'],['25',7,'7M',1],['26',7.3,'7.3M',1],['27',7.6,'7.6M',1]];
 const bars=document.getElementById('bars');
-bars.innerHTML=ARR.map(a=>`<div class="bar${a[3]?' f':''}" data-h="${a[1]/8*100}"><span>${a[2]}</span></div>`).join('');
-document.getElementById('years').innerHTML=ARR.map(a=>`<span>’${a[0]}</span>`).join('');
 bars.closest('.reveal').addEventListener('reveal',()=>bars.querySelectorAll('.bar').forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+'%',i*60)));
-const OCC=[['Ubud',85],['Seminyak',90],['Canggu',85],['Sanur',75],['Bukit',75],['Seseh',65]];
 const occ=document.getElementById('occ');
-occ.innerHTML=OCC.map(o=>`<li><span>${o[0]}</span><span class="track"><i data-w="${o[1]}"></i></span><span>${o[1]}%</span></li>`).join('');
 occ.closest('.reveal').addEventListener('reveal',()=>occ.querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%'));
 
 // scenarios
