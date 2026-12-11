@@ -1,4 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.maisonverdebali.com/</loc><lastmod>2026-12-09</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.maisonverdebali.com/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maisonverdebali.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.maisonverdebali.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.maisonverdebali.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.maisonverdebali.com/lt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maisonverdebali.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maisonverdebali.com/"/>
+  </url>
+  <url>
+    <loc>https://www.maisonverdebali.com/ru/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maisonverdebali.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.maisonverdebali.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.maisonverdebali.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.maisonverdebali.com/lt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maisonverdebali.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maisonverdebali.com/"/>
+  </url>
+  <url>
+    <loc>https://www.maisonverdebali.com/pl/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maisonverdebali.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.maisonverdebali.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.maisonverdebali.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.maisonverdebali.com/lt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maisonverdebali.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maisonverdebali.com/"/>
+  </url>
+  <url>
+    <loc>https://www.maisonverdebali.com/lt/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maisonverdebali.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.maisonverdebali.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.maisonverdebali.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.maisonverdebali.com/lt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maisonverdebali.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maisonverdebali.com/"/>
+  </url>
+  <url>
+    <loc>https://www.maisonverdebali.com/fr/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.maisonverdebali.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.maisonverdebali.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.maisonverdebali.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://www.maisonverdebali.com/lt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.maisonverdebali.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.maisonverdebali.com/"/>
+  </url>
 </urlset>
