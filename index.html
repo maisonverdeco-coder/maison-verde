@@ -1529,7 +1529,6 @@ function setLang(l,save){
   tr(document.body);setPlan(curPlan);setScenario(curScen);document.querySelectorAll('img[data-src-lang]').forEach(i=>{const u=i.dataset.srcLang.replace('{l}',l);if(i.getAttribute('src')!==u)i.src=u});
   document.getElementById('langCur').textContent=l.toUpperCase();setWa();
   langEl.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-current',b.dataset.l===l));
-  if(save){try{localStorage.setItem('mv-lang',l)}catch(e){}}
 }
 
 // WhatsApp: localized prefilled text with site tag (for amoCRM tag «сайт»)
@@ -1544,8 +1543,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLang()});
   let l=null;
   try{const q=new URLSearchParams(location.search).get('lang')||(location.hash.match(/lang=([a-z]{2})/)||[])[1];if(q)l=q.toLowerCase()}catch(e){}
   if(!l&&window.PAGE_LANG)l=window.PAGE_LANG;
-  if(!l){try{l=localStorage.getItem('mv-lang')}catch(e){}}
-  if(!l){for(const x of (navigator.languages||[navigator.language||'en'])){const c=(x||'').slice(0,2).toLowerCase();if(LANG_OK.includes(c)){l=c;break}}}
+  // the main page always opens in English; other languages live at /ru/ /pl/ /lt/ /fr/
   setLang(l||'en',false);
 })();
 </script>

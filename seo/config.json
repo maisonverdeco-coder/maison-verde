@@ -49,10 +49,6 @@
    "setLang(b.dataset.l,true);window.__langUrl&&__langUrl(b.dataset.l);closeLang()"
   ],
   [
-   "if(!l){try{l=localStorage.getItem('mv-lang')}catch(e){}}",
-   "if(!l&&window.PAGE_LANG)l=window.PAGE_LANG;\n  if(!l){try{l=localStorage.getItem('mv-lang')}catch(e){}}"
-  ],
-  [
    "LANG=l;document.documentElement.lang=l;",
    "LANG=l;document.documentElement.lang=l;if(window.SEO_T&&SEO_T[l]){document.title=SEO_T[l][0];var md=document.querySelector('meta[name=description]');if(md)md.content=SEO_T[l][1]}"
   ]
